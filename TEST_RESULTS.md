@@ -47,7 +47,7 @@ rank prediction, and not evidence about the server cutoff.
 | bank 20%, skim 15%/40 alone | +43.539 | 36.4 | 952/34 | +15.24 | met |
 | add cap 1.6x / 1.7x | +45.553 / +9.560 | 36.3 / 52.3 | 942/34, 655/34 | +15.93 / -0.62 | met / NOT |
 | add cap 1.8x / 1.9x | +49.206 / +49.227 | 36.6 | 1023/34, 1033/34 | +20.19 / +20.30 | met |
-| **e7: add cap 1.9x, bank 20%, skim 15%/40, mint budget 52, reentry 1200/2.0x** | **+48.769** | **36.6** | **1033/34** | **+20.30** | **met** |
+| **e7: add cap 1.9x, bank 20%, skim 15%/40, mint budget 52, reentry 1200/2.0x, no dust adds** | **+48.708** | **36.6** | **1014/34** | **+20.23** | **met** |
 | e7 + stop 0.72 / time stop 450 / dip ceil 0.90 | +13.014 / +8.403 / +15.610 | 38.7 / 52.8 / 40.2 | — | negative-ish | mixed |
 | e7 + thinner breadth 20/0.8% | +14.937 | 40.4 | 789/33 | -0.51 | met |
 
@@ -65,7 +65,7 @@ grade near the top of the variants tried and guardrails met.
 It does not ship a claim that any local number crosses the
 cutoff.
 
-Final local grade of the shipped files: 1,033 fills over 34
+Final local grade of the shipped files: 1,014 fills over 34
 coins, 35 round trips, win rate 0.514, max drawdown 36.6%,
 guardrails met, L1 regrade reproduced byte for byte. The
 verdict that counts is the next server board read.

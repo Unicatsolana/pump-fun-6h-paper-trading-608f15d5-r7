@@ -444,7 +444,7 @@ export function createStrategy(cfg = CFG) {
       const target = Math.max(cfg.seedFloor, targetFrac * brake * equity);
       const pending = pendingBuySol.get(mint) ?? 0;
       if (
-        cost + pending < target &&
+        target - cost - pending >= 0.02 &&
         slot - c.lastBuy >= 1 &&
         flow >= cfg.addFlowMin &&
         (avgPrice === 0 || price <= avgPrice * cfg.addMaxMult) &&
